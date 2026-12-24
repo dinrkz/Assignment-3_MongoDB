@@ -17,6 +17,4 @@ A student searches for a title, checks availability and borrows a physical copy 
 3. Edit the Markdown and DOT sources. Regenerate diagrams from docs/a3 with `dot -Tsvg ERD.dot -o ERD.svg` and the equivalent for CRD.
 4. Before submission, put all five sections, diagrams, examples and queries inside a readable PDF (10 pages maximum plus cover). Include everyone on the cover. Upload A3_LastName_FirstName_Group.pdf and the repository link to LMS by the end of week 4. Verify instructor access and prepare individually.
 
-## AI usage draft
-ChatGPT drafted the assumptions, model, diagrams, documents and query examples. Record the team's actual checks, revisions and reasons here before submitting.
 
