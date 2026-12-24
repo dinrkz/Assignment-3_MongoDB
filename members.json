@@ -1,0 +1,9 @@
+{
+  "_id": "M001",
+  "fullName": "Dana Askar",
+  "studentId": "ST-1042",
+  "email": "dana@example.org",
+  "registrationDate": {
+    "$date": "2026-12-01T08:00:00Z"
+  }
+}

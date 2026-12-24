@@ -1,0 +1,16 @@
+{
+  "_id": "B001",
+  "title": "Dune",
+  "titleKey": "dune",
+  "isbn": "9780441172719",
+  "authors": [
+    {
+      "name": "Frank Herbert",
+      "role": "author"
+    }
+  ],
+  "category": "Science fiction",
+  "publicationYear": 1990,
+  "totalCopies": 2,
+  "availableCopies": 1
+}

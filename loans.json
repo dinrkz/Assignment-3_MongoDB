@@ -1,0 +1,15 @@
+{
+  "_id": "L001",
+  "memberId": "M001",
+  "copyId": "C001",
+  "bookId": "B001",
+  "bookTitle": "Dune",
+  "loanDate": {
+    "$date": "2026-12-10T08:00:00Z"
+  },
+  "dueDate": {
+    "$date": "2026-12-24T08:00:00Z"
+  },
+  "returnDate": null,
+  "status": "active"
+}

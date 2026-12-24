@@ -1,0 +1,12 @@
+{
+  "_id": "R001",
+  "memberId": "M001",
+  "bookId": "B001",
+  "reservationDate": {
+    "$date": "2026-12-08T08:00:00Z"
+  },
+  "expirationDate": {
+    "$date": "2026-12-15T08:00:00Z"
+  },
+  "status": "fulfilled"
+}

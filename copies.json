@@ -1,0 +1,7 @@
+{
+  "_id": "C001",
+  "bookId": "B001",
+  "barcode": "LIB-0001",
+  "status": "on_loan",
+  "shelfLocation": "F-12"
+}

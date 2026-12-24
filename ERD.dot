@@ -1,0 +1,17 @@
+digraph Library {
+graph [rankdir=LR,pad=.25,nodesep=.5,ranksep=.7,bgcolor="white"]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",color="#247477",fillcolor="#E5F5F1",margin=".18,.13"]
+edge [fontname="DejaVu Sans",fontsize=10,color="#37566f",fontcolor="#213e56"]
+Book [label="BOOK\nISBN, title, category, year"]
+Author [label="AUTHOR CREDIT\nname, role"]
+Copy [label="COPY\nbarcode, shelf, status"]
+Member [label="MEMBER\nstudent ID, name, email"]
+Loan [label="LOAN\nissued, due, returned",fillcolor="#fff0cf"]
+Reservation [label="RESERVATION\ncreated, expires, status",fillcolor="#fff0cf"]
+Book -> Author [label="1 to 1–8 credits"]
+Book -> Copy [label="1 to 1–10"]
+Copy -> Loan [label="1 to 0–30/year"]
+Member -> Loan [label="1 to 0–40/year"]
+Member -> Reservation [label="1 to 0–15/year"]
+Book -> Reservation [label="1 to 0–100/year"]
+}

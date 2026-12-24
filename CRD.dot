@@ -1,0 +1,16 @@
+digraph Library {
+graph [rankdir=LR,pad=.25,nodesep=.5,ranksep=.7,bgcolor="white"]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",color="#247477",fillcolor="#E5F5F1",margin=".18,.13"]
+edge [fontname="DejaVu Sans",fontsize=10,color="#37566f",fontcolor="#213e56"]
+books [label="books\n_id, title, isbn\nauthors[1–8] {name, role}\ntotalCopies, availableCopies"]
+copies [label="copies\n_id, bookId, barcode\nshelfLocation, status"]
+members [label="members\n_id, studentId, fullName\nemail, registrationDate"]
+loans [label="loans\n_id, copyId, memberId\nbookId, bookTitle\nloanDate, dueDate, returnDate, status",fillcolor="#fff0cf"]
+reservations [label="reservations\n_id, memberId, bookId\nreservationDate, expirationDate, status",fillcolor="#fff0cf"]
+copies -> books [label="N:1 bookId"]
+loans -> copies [label="N:1 copyId"]
+loans -> members [label="N:1 memberId"]
+loans -> books [label="N:1 bookId (snapshot link)",style=dashed]
+reservations -> members [label="N:1 memberId"]
+reservations -> books [label="N:1 bookId"]
+}
