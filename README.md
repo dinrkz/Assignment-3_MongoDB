@@ -1,1 +1,1 @@
-# Assignment-3-MongoDB-
+# Assignment 3 MongoDB
